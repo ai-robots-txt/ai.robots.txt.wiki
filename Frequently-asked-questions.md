@@ -4,7 +4,7 @@ The short answer is that we don't. `robots.txt` is a well-established standard b
 
 ### Can we block crawlers based on user agent strings?
 
-Yes, provided the crawlers identify themselves and your application/hosting supports doing so. To this end we've added [apache.conf.txt](https://github.com/ai-robots-txt/ai.robots.txt/blob/main/apache.conf.txt) and [nginx.conf.txt](https://github.com/ai-robots-txt/ai.robots.txt/blob/main/nginx.conf.txt). We'll happily take contributions aimed at improving these brief snippets.
+Yes, provided the crawlers identify themselves and your application/hosting supports doing so.
 
 ### Why should we block these crawlers?
 
